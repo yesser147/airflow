@@ -1,0 +1,16 @@
+{"timestamp":"2025-11-10T19:56:56.516965","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T19:57:32.719189","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T19:58:05.134058","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T19:58:36.331533","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T19:59:07.178128","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T19:59:37.453873","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T20:00:07.832278","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T20:00:38.426490","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T20:01:08.893381","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T20:01:39.179013","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T20:02:09.446111","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T20:02:40.329485","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T20:03:11.030221","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T20:03:41.719171","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T20:04:12.014397","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T20:04:42.878267","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}

@@ -1,0 +1,11 @@
+{"timestamp":"2025-09-09T13:57:26.709040","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-09T13:57:26.710186","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/daily.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-09T13:57:26.785299Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T13:57:26.785840Z","level":"info","event":" Previous state of the Task instance: queued","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T13:57:26.786626Z","level":"info","event":"Current task name:end_task","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T13:57:26.787030Z","level":"info","event":"Dag name:my_dag_name","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T13:57:26.787349Z","level":"info","event":"✅ DAG finished successfully!","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T13:57:26.787665Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T13:57:26.787931Z","level":"info","event":" Previous state of the Task instance: running","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T13:57:26.788270Z","level":"info","event":"Task operator:<Task(PythonOperator): end_task>","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T13:57:26.734107","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

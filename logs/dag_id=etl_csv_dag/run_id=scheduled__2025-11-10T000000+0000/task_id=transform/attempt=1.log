@@ -1,0 +1,15 @@
+{"timestamp":"2025-11-10T19:58:26.515438","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-10T19:58:26.516287","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/ETL.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T19:58:26.599585Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.600457Z","level":"info","event":" Previous state of the Task instance: queued","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.601679Z","level":"info","event":"Current task name:transform","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.604397Z","level":"info","event":"Dag name:etl_csv_dag","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.614681Z","level":"info","event":"Data transformed:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.626168Z","level":"info","event":"   A1  A2    A4   A5","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.627926Z","level":"info","event":"0   7  10  12.2  1.0","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.628432Z","level":"info","event":"1  20  22  13.3  0.0","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.628832Z","level":"info","event":"2  10   8  22.1  NaN","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.652783","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-11-10T19:58:26.729146Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.729659Z","level":"info","event":" Previous state of the Task instance: running","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T19:58:26.730103Z","level":"info","event":"Task operator:<Task(PythonOperator): transform>","chan":"stdout","logger":"task"}

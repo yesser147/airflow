@@ -1,0 +1,12 @@
+{"timestamp":"2025-09-12T11:17:05.417447","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-12T11:17:05.418312","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-12T11:17:05.490271Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-12T11:17:05.493651Z","level":"info","event":" Previous state of the Task instance: queued","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-12T11:17:05.494335Z","level":"info","event":"Current task name:transform_data","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-12T11:17:05.494880Z","level":"info","event":"Dag name:scrapping_web","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-12T11:17:05.528334","level":"warning","event":"/opt/airflow/dags/extract_opendata_excel.py:35: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.\n  df = pd.read_json(raw_json)\n","logger":"py.warnings"}
+{"timestamp":"2025-09-12T11:17:05.546610Z","level":"info","event":"Data transformation completed.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-12T11:17:05.627563Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-12T11:17:05.632208Z","level":"info","event":" Previous state of the Task instance: running","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-12T11:17:05.634203Z","level":"info","event":"Task operator:<Task(PythonOperator): transform_data>","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-12T11:17:05.547356","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

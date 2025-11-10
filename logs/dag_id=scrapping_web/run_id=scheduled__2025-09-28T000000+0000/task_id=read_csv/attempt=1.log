@@ -1,0 +1,11 @@
+{"timestamp":"2025-09-28T19:34:44.901148","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-28T19:34:44.903027","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/extract_opendata_excel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T19:34:45.575547Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T19:34:45.576414Z","level":"info","event":" Previous state of the Task instance: queued","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T19:34:45.576803Z","level":"info","event":"Current task name:read_csv","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T19:34:45.577155Z","level":"info","event":"Dag name:scrapping_web","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T19:34:45.577458Z","level":"info","event":"Read CSV completed.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T19:34:45.577698Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T19:34:45.577930Z","level":"info","event":" Previous state of the Task instance: running","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T19:34:45.578160Z","level":"info","event":"Task operator:<Task(PythonOperator): read_csv>","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T19:34:45.378298","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

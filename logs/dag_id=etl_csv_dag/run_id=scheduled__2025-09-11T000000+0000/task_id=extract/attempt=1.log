@@ -1,0 +1,15 @@
+{"timestamp":"2025-09-11T21:34:55.389970","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-11T21:34:55.390609","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/ETL.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-11T21:34:56.119603Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.120426Z","level":"info","event":" Previous state of the Task instance: queued","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.120994Z","level":"info","event":"Current task name:extract","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.121264Z","level":"info","event":"Dag name:etl_csv_dag","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.121484Z","level":"info","event":"Data extracted:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.121689Z","level":"info","event":"   A1  A2  A3    A4   A5","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.121897Z","level":"info","event":"0   7  10  AA  12.2  1.0","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.122098Z","level":"info","event":"1  20  22  BC  13.3  0.0","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.122291Z","level":"info","event":"2  10   8  AA  22.1  NaN","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.122488Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.122682Z","level":"info","event":" Previous state of the Task instance: running","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:56.122921Z","level":"info","event":"Task operator:<Task(PythonOperator): extract>","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T21:34:55.438699","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

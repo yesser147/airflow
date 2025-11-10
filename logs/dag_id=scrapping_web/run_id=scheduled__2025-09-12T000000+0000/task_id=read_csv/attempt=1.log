@@ -1,0 +1,1 @@
+{"timestamp":"2025-09-12T10:59:34.637065","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
